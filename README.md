@@ -1,13 +1,19 @@
-# ExileHUD Lite 2 V2.1 — Conquerors of Wraeclast (1.0) Crafting Cheat Sheet Edition
+# ExileHUD Lite 2 V2.3 — Conquerors of Wraeclast (1.0) Endgame & Trade Edition
 
-[![Get ExileHUD Lite 2 V2.1 on itch.io](https://img.shields.io/badge/Get_V2.1_on_itch.io-%247.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
+[![Get ExileHUD Lite 2 V2.3 on itch.io](https://img.shields.io/badge/Get_V2.3_on_itch.io-%247.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
 [![PoE2 1.0](https://img.shields.io/badge/PoE2_1.0-Conquerors_of_Wraeclast_Ready-FF6B00?style=for-the-badge)](https://yjynkiaw.itch.io/exilehud-lite-2)
 [![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows_10%2F11_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
 [![GGG ToS Safe](https://img.shields.io/badge/GGG_ToS_Safe-100%25_Zero_Memory_Reading-2EA44F?style=for-the-badge)](https://yjynkiaw.itch.io/exilehud-lite-2)
-[![GitHub Issues](https://img.shields.io/badge/Feedback_%26_Support-GitHub_Issues-24292F?style=for-the-badge&logo=github)](https://github.com/Aa8601213213/exilehud-lite-2/issues)
 
-> **V2.1 — the "don't brick your weapon" update for `Path of Exile 2: Conquerors of Wraeclast` (1.0).**
-> A one-key in-game cheat sheet for all **19 Forgemark & Bloodmark crafting currencies**, the **3 Siege Factions**, the new **Act 5/6 permanent rewards** (+40 Spirit), and crash-fix tips — on top of everything from V2.0. **100% zero memory reading** (`<35 MB` RAM, `0.0%` combat CPU).
+> **V2.3 Endgame & Trade Update for `Path of Exile 2: Conquerors of Wraeclast` (1.0):**
+> - **Waystone Hazard Radar + Stash Regex Generator:** `Ctrl+C` any Waystone for an instant 4s red/green safety banner across 14 lethal mods, plus an on-demand `<=250`-char PoE2 stash regex builder with 1-click copy.
+> - **Trade Whisper Overlay (Zero Macros):** Read-only `Client.txt` watcher for `@From` trade whispers with compact corner cards (max 3) & 1-click clipboard copy (`/invite`, `1 min, in map`, `Sold, ty`).
+> - **Map Timer & Maps/Hour:** Auto-tracks active map time, today's map count, and Maps/Hr while pausing in Hideout/Towns.
+> - **4K Zero-Idle-Redraw + Clean Minimal Default Mode + Multi-Monitor Support** — still **100% zero memory reading** (`<35 MB` RAM, `0.0%` combat CPU).
+
+👉 **[Get ExileHUD Lite 2 V2.3 on itch.io ($7.99 one-time, free update for existing buyers)](https://yjynkiaw.itch.io/exilehud-lite-2)**
+
+---
 
 ![ExileHUD Lite 2 V2.1](./itch_v21_banner_1280x720.png)
 
