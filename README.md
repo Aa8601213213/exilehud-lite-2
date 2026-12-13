@@ -1,9 +1,9 @@
 # ExileHUD Lite 2 V2.3 — Conquerors of Wraeclast (1.0) Endgame & Trade Edition
 
-[![Get ExileHUD Lite 2 V2.3 on itch.io](https://img.shields.io/badge/Get_V2.3_on_itch.io-%247.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
-[![PoE2 1.0](https://img.shields.io/badge/PoE2_1.0-Conquerors_of_Wraeclast_Ready-FF6B00?style=for-the-badge)](https://yjynkiaw.itch.io/exilehud-lite-2)
-[![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows_10%2F11_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
-[![GGG ToS Safe](https://img.shields.io/badge/GGG_ToS_Safe-100%25_Zero_Memory_Reading-2EA44F?style=for-the-badge)](https://yjynkiaw.itch.io/exilehud-lite-2)
+[![Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/exilehud-lite-2](https://yjynkiaw.itch.io/exilehud-lite-2)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 > **V2.3 Endgame & Trade Update for `Path of Exile 2: Conquerors of Wraeclast` (1.0):**
 > - **Waystone Hazard Radar + Stash Regex Generator:** `Ctrl+C` any Waystone for an instant 4s red/green safety banner across 14 lethal mods, plus an on-demand `<=250`-char PoE2 stash regex builder with 1-click copy.
@@ -11,13 +11,13 @@
 > - **Map Timer & Maps/Hour:** Auto-tracks active map time, today's map count, and Maps/Hr while pausing in Hideout/Towns.
 > - **4K Zero-Idle-Redraw + Clean Minimal Default Mode + Multi-Monitor Support** — still **100% zero memory reading** (`<35 MB` RAM, `0.0%` combat CPU).
 
-👉 **[Get ExileHUD Lite 2 V2.3 on itch.io ($7.99 one-time, free update for existing buyers)](https://yjynkiaw.itch.io/exilehud-lite-2)**
+👉 **[Get ExileHUD Lite 2 V2.3 on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/exilehud-lite-2)**
 
 ---
 
 ![ExileHUD Lite 2 V2.1](./itch_v21_banner_1280x720.png)
 
-👉 **[Get ExileHUD Lite 2 V2.1 on itch.io ($7.99 one-time, free update for existing buyers)](https://yjynkiaw.itch.io/exilehud-lite-2)**
+👉 **[Get ExileHUD Lite 2 V2.1 on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/exilehud-lite-2)**
 
 ---
 
@@ -35,7 +35,7 @@
 5. **Crisp on 4K** — per-monitor DPI-aware vector rendering at `2.0x` scale; no emoji tofu boxes; overlay cards never overlap.
 6. **Everything from V2.0 stays** — auto-locked `Conquerors of Wraeclast` Trade2 league + switcher, 19-currency / 3-way-shield-split 4-tier `.filter` studio, 77 hand-drawn zone and boss schematics, 38 permanent-reward tracker.
 
-👉 **[Get ExileHUD Lite 2 V2.1 on itch.io ($7.99 One-Time)](https://yjynkiaw.itch.io/exilehud-lite-2)**
+👉 **[Get ExileHUD Lite 2 V2.1 on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/exilehud-lite-2)**
 
 ---
 
@@ -82,6 +82,5 @@ Most PoE2 overlays ship inside **Overwolf** or **Electron**, using **600 MB – 
 
 <div align="center">
 
-[![Get ExileHUD Lite 2 V2.1 on itch.io](https://img.shields.io/badge/Download_ExileHUD_Lite_2_V2.1_on_itch.io-%247.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
 
 </div>
