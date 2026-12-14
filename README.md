@@ -1,16 +1,16 @@
-# ExileHUD Lite 2 V3.0 — Path of Exile 2 Lightweight Companion Overlay
+# ExileHUD Lite 2 V3.1 — Path of Exile 2 Lightweight Companion Overlay
 
-[![Download V3.0 on itch.io](https://img.shields.io/badge/Download_V3.0_on_itch.io-Free_%2F_Pay_What_You_Want-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
+[![Download V3.1 on itch.io](https://img.shields.io/badge/Download_V3.0_on_itch.io-Free_%2F_Pay_What_You_Want-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
 [![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows_10%2F11_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yjynkiaw.itch.io/exilehud-lite-2)
 [![GGG ToS Safe](https://img.shields.io/badge/GGG_ToS_Safe-100%25_Zero_Memory_Reading-2EA44F?style=for-the-badge)](https://yjynkiaw.itch.io/exilehud-lite-2)
 
-> **ExileHUD Lite 2 V3.0** is a pure native Windows click-through HUD for **Path of Exile 2** — **100% zero memory reading**, **zero automated keystrokes**, portable single `.exe`, `<35 MB` RAM, and `0.0%` combat CPU.
+> **ExileHUD Lite 2 V3.1** is a pure native Windows click-through HUD for **Path of Exile 2** — **100% zero memory reading**, **zero automated keystrokes**, portable single `.exe`, `<35 MB` RAM, and `0.0%` combat CPU.
 
-👉 **[Download ExileHUD Lite 2 V3.0 on itch.io (Free / $0 or Donate)](https://yjynkiaw.itch.io/exilehud-lite-2)**
+👉 **[Download ExileHUD Lite 2 V3.1 on itch.io (Free / $0 or Donate)](https://yjynkiaw.itch.io/exilehud-lite-2)**
 
 ---
 
-## What's New in V3.0
+## What's New in V3.1
 
 - **3-Mode Clean Dock:** Switch effortlessly between Minimal, Standard, and Full layouts to keep your screen clutter-free during mapping and boss fights.
 - **Dual-Monitor & 4K HiDPI Fix:** Crisp per-monitor DPI-aware rendering with full support for negative coordinates and multi-monitor setups.
@@ -23,7 +23,7 @@
 
 ## Why ExileHUD Lite 2?
 
-| Metric | Overwolf / Electron Overlays | **ExileHUD Lite 2 V3.0** |
+| Metric | Overwolf / Electron Overlays | **ExileHUD Lite 2 V3.1** |
 | :--- | :--- | :--- |
 | Memory Footprint | 600 MB - 950 MB+ | **`<35 MB`** |
 | Combat CPU | 3% - 6% | **`0.0%`** |
